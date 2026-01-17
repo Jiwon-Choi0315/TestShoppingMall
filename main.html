@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title> main page </title>
+        <style>
+            .card_img {
+                width:200px;
+                height:200px;
+            }
+
+            .card_button {
+                text-align: center;
+                align-self: center;
+            }
+
+            .description {
+                text-align: center;
+            }
+
+            .card {
+                text-align: center;
+            }
+
+            h1 { text-align: center;}
+            
+        </style>
+    </head>
+    <body>
+        <h1> Tennis Racquet Shop </h1>
+        <div class="description">
+            Welcome to the market! <br>
+            Empty your pocket!
+            <br>
+            <br>
+            <a href="./orderlist.html"> order list </a>
+            <br>
+            <br>
+        </div>
+        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr">
+            <div class="card">
+                <img class="card_img" src="./img/blueRacket.png">
+                <p class="card_title"> Blue Racquet</p>
+                <input class="card_button" type="button" value="order"
+                    onclick="location.href='/order?productId=1'">
+            </div>
+            <div class="card">
+                <img class="card_img" src="./img/redRacket.png">
+                <p class="card_title"> Red Racquet</p>
+                <input class="card_button" type="button" value="order" 
+                    onclick="location.href='/order?productId=2'">
+            </div>
+            <div class="card">
+                <img class="card_img" src="./img/blackRacket.png">
+                <p class="card_title"> Black Racquet</p>
+                <input class="card_button" type="button" value="order"
+                    onclick="location.href='/order?productId=3'">
+            </div>
+        </div>
+    </body>
+</html>
